@@ -20,13 +20,25 @@ TODO: Can we move all of the config into Single Doctype ?
 
 ### ZK Terminal
 
+TODO:
+* อยากรู้ว่า Terminal ถูกสร้างขึ้นมาอย่างไร และต้องการค่าอะไรที่เป็น Required ตั้งต้นนบ้าง?
+* มีข้อมูลไหนที่ไม่ได้จำเป็นต้องมีบ้าง
+
+Fields:
+* Is Main -> มีได้มากกว่า 1 อันไหม main ทำหน้าที่อะไรบ้าง
+* Device Type -> ??? จำเป็นต้องมีไหม
+* Registry Code -> ทำไมต้องมี ใช้ ID แทนไม่ได้หรือ
+* Last Activities -> ทำไมต้องมี? ก็มี Log อยู่แล้ว
+* Option -> คืออะไร
+
+
 ### ZK User
 
 * User Name
 * Password --> what password, this can be used for check-in?
-* Privilege
-* Group
-* Main Status
+* Privilege ---> ???
+* Group ---> ???
+* Main Status ---> เป็นอะไรได้บ้าง
 * Sync Terminal
 
 ### ZK Bio Photo
