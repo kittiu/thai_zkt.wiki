@@ -18,4 +18,20 @@ TODO: Can we move all of the config into Single Doctype ?
 * ERPNEXT_URL = 'http://192.168.147.227:8000/'
 * LOGS_DIRECTORY = '/tmp'
 
+### ZK Terminal
+
+### ZK User
+
+User Name
+Password --> what password, this can be used for check-in?
+Privilege
+Group
+Main Status
+Sync Terminal
+
+### ZK Bio Photo
+
+### ZK Bio Data
+
+
 
