@@ -6,6 +6,7 @@ Welcome to the thai_zkt wiki!
 * 1 ZK User can have more than 1 Bio Photo ? Why, or how it works ?
 * local_config.py -> allowed_exceptions หมายถึงกรณีที่ระบบไม่ต้องการทำอะไรทั้งหมด จากการเรียก cdata ?
 * LOGS_DIRECTORY เก็บอะไรบ้าง ใครเป็นคนสร้าง ย้ายไปไว้ที่ new table ดีไหม
+** Log ไฟล์ เหมือนจะไม่มีเก็บว่ามาจาก Device Serial Number ไหน
 
 ## Main Components
 
@@ -27,7 +28,7 @@ TODO:
 Fields:
 * Is Main -> มีได้มากกว่า 1 อันไหม main ทำหน้าที่อะไรบ้าง
 * Device Type -> ??? จำเป็นต้องมีไหม
-* Registry Code -> ทำไมต้องมี ใช้ ID แทนไม่ได้หรือ
+* Registry Code -> ทำไมต้องมี ใช้ ID, Serial Number แทนไม่ได้หรือ
 * Last Activities -> ทำไมต้องมี? ก็มี Log อยู่แล้ว
 * Option -> คืออะไร
 
@@ -41,9 +42,9 @@ Fields:
 * Main Status ---> เป็นอะไรได้บ้าง
 * Sync Terminal
 
-### ZK Bio Photo
+### ZK Bio Photo, ZK Bio Data
 
-### ZK Bio Data
+ลองดูว่าแต่ละฟิลด์ทำอะไร ลบทิ้งได้หรือไม่
 
 
 
