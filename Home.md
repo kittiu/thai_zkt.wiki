@@ -22,12 +22,12 @@ TODO: Can we move all of the config into Single Doctype ?
 
 ### ZK User
 
-User Name
-Password --> what password, this can be used for check-in?
-Privilege
-Group
-Main Status
-Sync Terminal
+* User Name
+* Password --> what password, this can be used for check-in?
+* Privilege
+* Group
+* Main Status
+* Sync Terminal
 
 ### ZK Bio Photo
 
